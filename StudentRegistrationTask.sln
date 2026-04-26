@@ -1,0 +1,31 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "frontend", "frontend", "{2BE9ACA6-933B-BF2A-3671-3E2EAC007D17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentRegistration.API", "backend\StudentRegistration.API.csproj", "{93D4EA3F-5D38-B8B4-53A1-DD824AF0B3DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93D4EA3F-5D38-B8B4-53A1-DD824AF0B3DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93D4EA3F-5D38-B8B4-53A1-DD824AF0B3DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93D4EA3F-5D38-B8B4-53A1-DD824AF0B3DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93D4EA3F-5D38-B8B4-53A1-DD824AF0B3DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{93D4EA3F-5D38-B8B4-53A1-DD824AF0B3DE} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D22EECFC-18F9-47A3-8EB9-3CF2AF05A686}
+	EndGlobalSection
+EndGlobal
